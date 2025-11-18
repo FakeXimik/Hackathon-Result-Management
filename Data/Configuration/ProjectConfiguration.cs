@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Data.Configuration
+namespace HackathonApp.Data.Configuration
 {
     internal class ProjectConfiguration
     {

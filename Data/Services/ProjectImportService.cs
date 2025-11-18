@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Data.Services
+namespace HackathonApp.Data.Services
 {
     internal class ProjectImportService
     {
