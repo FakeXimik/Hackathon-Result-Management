@@ -1,4 +1,4 @@
-﻿using HackathonApp.Data.Configuration;
+﻿    using HackathonApp.Data.Configuration;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
