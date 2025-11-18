@@ -4,7 +4,7 @@ using System.Text;
 
 namespace HackathonApp.Data.Models
 {
-
+    // Create a Project model (template with properties)
     public class Project
     {
         public int Id { get; set; }
