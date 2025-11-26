@@ -63,12 +63,14 @@ namespace HackathonApp.Data.Services
                     }
                     catch (FormatException ex)
                     {
-                        result.Errors.Add($"Record Id='{(string)element.Attribute("Id")}': {ex.Message}");
+                        string idValue = element.Element("Id")?.Value ?? "unknown";
+                        result.Errors.Add($"Record Id='{idValue}': {ex.Message}");
                         result.Skipped++;
                     }
                     catch (Exception ex)
                     {
-                        result.Errors.Add($"Record Id='{(string)element.Attribute("Id")}': Unexpected error - {ex.Message}");
+                        string idValue = element.Element("Id")?.Value ?? "unknown";
+                        result.Errors.Add($"Record Id='{idValue}': Unexpected error - {ex.Message}");
                         result.Skipped++;
                     }
                 }
@@ -85,21 +87,23 @@ namespace HackathonApp.Data.Services
             return result;
         }
 
-            //Parse element into DTO
+        //Parse element into DTO
         private ProjectXmlDto ParseDto(XElement element)
         {
-            int GetIntAttribute(string name)
+            
+            int GetIntElement(string name)
             {
-                XAttribute? attr = element.Attribute(name);
-                if (attr == null || !int.TryParse(attr.Value, out var value))
-                    throw new FormatException($"'{name}' attribute is missing or invalid");
+                XElement? elem = element.Element(name);
+                if (elem == null || !int.TryParse(elem.Value, out var value))
+                    throw new FormatException($"'{name}' element is missing or invalid");
                 return value;
             }
 
+            
             string GetStringElement(string name, int maxLength)
             {
                 XElement? elem = element.Element(name);
-                string value = elem?.Value?.Trim() ?? string.Empty;
+                String? value = elem?.Value?.Trim() ?? string.Empty;
                 if (value.Length > maxLength)
                     throw new FormatException($"'{name}' exceeds maximum length of {maxLength}");
                 return value;
@@ -123,16 +127,15 @@ namespace HackathonApp.Data.Services
                 return value;
             }
 
-            // Field parsing
             return new ProjectXmlDto
             {
-                Id = GetIntAttribute("Id"),
+                Id = GetIntElement("Id"), 
                 TeamName = GetStringElement("TeamName", 100),
                 ProjectName = GetStringElement("ProjectName", 120),
                 Category = GetStringElement("Category", 50),
                 EventDate = GetDateElement("EventDate"),
                 Score = GetDecimalElement("Score", 0m, 100m),
-                Members = (int)GetDecimalElement("Members", 1m, 15m),
+                Members = GetIntElement("Members"), 
                 Captain = GetStringElement("Captain", 100)
             };
         }
