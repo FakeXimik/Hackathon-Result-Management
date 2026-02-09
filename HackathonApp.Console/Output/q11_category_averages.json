@@ -1,0 +1,38 @@
+[
+  {
+    "category": "AgriTech",
+    "averageScore": 80.350000
+  },
+  {
+    "category": "AI-ML",
+    "averageScore": 94.900000
+  },
+  {
+    "category": "Civic",
+    "averageScore": 88.600000
+  },
+  {
+    "category": "CyberSec",
+    "averageScore": 90.250000
+  },
+  {
+    "category": "EduTech",
+    "averageScore": 84.700000
+  },
+  {
+    "category": "Energy",
+    "averageScore": 87.500000
+  },
+  {
+    "category": "FinTech",
+    "averageScore": 85.600000
+  },
+  {
+    "category": "HealthTech",
+    "averageScore": 91.100000
+  },
+  {
+    "category": "SmartCity",
+    "averageScore": 88.700000
+  }
+]

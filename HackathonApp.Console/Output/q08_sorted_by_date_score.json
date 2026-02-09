@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "teamName": "ByteForge",
+    "projectName": "CareLink",
+    "category": "HealthTech",
+    "eventDate": "2023-11-18",
+    "score": 92.5,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 2,
+    "teamName": "QuantumQuokkas",
+    "projectName": "LedgerLite",
+    "category": "FinTech",
+    "eventDate": "2024-03-15",
+    "score": 88.3,
+    "members": 4,
+    "captain": "Mark Toth"
+  },
+  {
+    "id": 3,
+    "teamName": "DataDruids",
+    "projectName": "ClassCraft",
+    "category": "EduTech",
+    "eventDate": "2024-03-15",
+    "score": 84.1,
+    "members": 3,
+    "captain": "Lili Nagy"
+  },
+  {
+    "id": 5,
+    "teamName": "NeuralNova",
+    "projectName": "DocuAI",
+    "category": "AI-ML",
+    "eventDate": "2024-06-02",
+    "score": 95.0,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 4,
+    "teamName": "CitySparks",
+    "projectName": "ParkWise",
+    "category": "SmartCity",
+    "eventDate": "2024-06-02",
+    "score": 90.2,
+    "members": 6,
+    "captain": "Peter Horvath"
+  },
+  {
+    "id": 7,
+    "teamName": "SecureSages",
+    "projectName": "PhishGuard",
+    "category": "CyberSec",
+    "eventDate": "2024-09-21",
+    "score": 91.4,
+    "members": 5,
+    "captain": "Eva Varga"
+  },
+  {
+    "id": 8,
+    "teamName": "GreenGrid",
+    "projectName": "WattWatch",
+    "category": "Energy",
+    "eventDate": "2024-09-21",
+    "score": 83.0,
+    "members": 3,
+    "captain": "Tamas Farkas"
+  },
+  {
+    "id": 6,
+    "teamName": "AgriGenius",
+    "projectName": "FieldSense",
+    "category": "AgriTech",
+    "eventDate": "2024-09-21",
+    "score": 79.5,
+    "members": 4,
+    "captain": "Bence Kiss"
+  },
+  {
+    "id": 10,
+    "teamName": "ByteForge",
+    "projectName": "ClinicQueue",
+    "category": "HealthTech",
+    "eventDate": "2024-11-10",
+    "score": 89.8,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 9,
+    "teamName": "HelpHub",
+    "projectName": "ReliefMap",
+    "category": "Civic",
+    "eventDate": "2024-11-10",
+    "score": 86.7,
+    "members": 6,
+    "captain": "Judit Molnar"
+  },
+  {
+    "id": 11,
+    "teamName": "NeuralNova",
+    "projectName": "InsightAI",
+    "category": "AI-ML",
+    "eventDate": "2025-03-07",
+    "score": 93.6,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 12,
+    "teamName": "QuantumQuokkas",
+    "projectName": "PayPulse",
+    "category": "FinTech",
+    "eventDate": "2025-03-07",
+    "score": 82.9,
+    "members": 4,
+    "captain": "Mark Toth"
+  },
+  {
+    "id": 15,
+    "teamName": "HelpHub",
+    "projectName": "FloodAlert",
+    "category": "Civic",
+    "eventDate": "2025-06-14",
+    "score": 90.5,
+    "members": 6,
+    "captain": "Judit Molnar"
+  },
+  {
+    "id": 13,
+    "teamName": "CitySparks",
+    "projectName": "RouteSmart",
+    "category": "SmartCity",
+    "eventDate": "2025-06-14",
+    "score": 87.2,
+    "members": 6,
+    "captain": "Peter Horvath"
+  },
+  {
+    "id": 14,
+    "teamName": "DataDruids",
+    "projectName": "MentorMatch",
+    "category": "EduTech",
+    "eventDate": "2025-06-14",
+    "score": 85.3,
+    "members": 3,
+    "captain": "Lili Nagy"
+  },
+  {
+    "id": 17,
+    "teamName": "GreenGrid",
+    "projectName": "SolarSync",
+    "category": "Energy",
+    "eventDate": "2025-09-05",
+    "score": 92.0,
+    "members": 4,
+    "captain": "Tamas Farkas"
+  },
+  {
+    "id": 16,
+    "teamName": "SecureSages",
+    "projectName": "MalwareMap",
+    "category": "CyberSec",
+    "eventDate": "2025-09-05",
+    "score": 89.1,
+    "members": 5,
+    "captain": "Eva Varga"
+  },
+  {
+    "id": 18,
+    "teamName": "AgriGenius",
+    "projectName": "HarvestHub",
+    "category": "AgriTech",
+    "eventDate": "2025-09-05",
+    "score": 81.2,
+    "members": 4,
+    "captain": "Bence Kiss"
+  },
+  {
+    "id": 19,
+    "teamName": "NeuralNova",
+    "projectName": "VisionAI",
+    "category": "AI-ML",
+    "eventDate": "2025-10-12",
+    "score": 96.1,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 20,
+    "teamName": "ByteForge",
+    "projectName": "TeleMed\u002B",
+    "category": "HealthTech",
+    "eventDate": "2025-10-12",
+    "score": 91.0,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  }
+]

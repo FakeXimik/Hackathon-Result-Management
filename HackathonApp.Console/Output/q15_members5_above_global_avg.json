@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "teamName": "ByteForge",
+    "projectName": "CareLink",
+    "category": "HealthTech",
+    "eventDate": "2023-11-18",
+    "score": 92.5,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 4,
+    "teamName": "CitySparks",
+    "projectName": "ParkWise",
+    "category": "SmartCity",
+    "eventDate": "2024-06-02",
+    "score": 90.2,
+    "members": 6,
+    "captain": "Peter Horvath"
+  },
+  {
+    "id": 5,
+    "teamName": "NeuralNova",
+    "projectName": "DocuAI",
+    "category": "AI-ML",
+    "eventDate": "2024-06-02",
+    "score": 95.0,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 7,
+    "teamName": "SecureSages",
+    "projectName": "PhishGuard",
+    "category": "CyberSec",
+    "eventDate": "2024-09-21",
+    "score": 91.4,
+    "members": 5,
+    "captain": "Eva Varga"
+  },
+  {
+    "id": 10,
+    "teamName": "ByteForge",
+    "projectName": "ClinicQueue",
+    "category": "HealthTech",
+    "eventDate": "2024-11-10",
+    "score": 89.8,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 11,
+    "teamName": "NeuralNova",
+    "projectName": "InsightAI",
+    "category": "AI-ML",
+    "eventDate": "2025-03-07",
+    "score": 93.6,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 15,
+    "teamName": "HelpHub",
+    "projectName": "FloodAlert",
+    "category": "Civic",
+    "eventDate": "2025-06-14",
+    "score": 90.5,
+    "members": 6,
+    "captain": "Judit Molnar"
+  },
+  {
+    "id": 16,
+    "teamName": "SecureSages",
+    "projectName": "MalwareMap",
+    "category": "CyberSec",
+    "eventDate": "2025-09-05",
+    "score": 89.1,
+    "members": 5,
+    "captain": "Eva Varga"
+  },
+  {
+    "id": 19,
+    "teamName": "NeuralNova",
+    "projectName": "VisionAI",
+    "category": "AI-ML",
+    "eventDate": "2025-10-12",
+    "score": 96.1,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 20,
+    "teamName": "ByteForge",
+    "projectName": "TeleMed\u002B",
+    "category": "HealthTech",
+    "eventDate": "2025-10-12",
+    "score": 91.0,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  }
+]

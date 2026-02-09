@@ -1,0 +1,38 @@
+[
+  {
+    "category": "AgriTech",
+    "count": 2
+  },
+  {
+    "category": "AI-ML",
+    "count": 3
+  },
+  {
+    "category": "Civic",
+    "count": 2
+  },
+  {
+    "category": "CyberSec",
+    "count": 2
+  },
+  {
+    "category": "EduTech",
+    "count": 2
+  },
+  {
+    "category": "Energy",
+    "count": 2
+  },
+  {
+    "category": "FinTech",
+    "count": 2
+  },
+  {
+    "category": "HealthTech",
+    "count": 3
+  },
+  {
+    "category": "SmartCity",
+    "count": 2
+  }
+]

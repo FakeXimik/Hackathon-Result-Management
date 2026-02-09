@@ -1,0 +1,22 @@
+[
+  {
+    "id": 19,
+    "teamName": "NeuralNova",
+    "projectName": "VisionAI",
+    "category": "AI-ML",
+    "eventDate": "2025-10-12",
+    "score": 96.1,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 20,
+    "teamName": "ByteForge",
+    "projectName": "TeleMed\u002B",
+    "category": "HealthTech",
+    "eventDate": "2025-10-12",
+    "score": 91.0,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  }
+]

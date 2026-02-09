@@ -94,7 +94,7 @@ namespace HackathonApp.Data.Services
             int GetIntElement(string name)
             {
                 XElement? elem = element.Element(name);
-                if (elem == null || !int.TryParse(elem.Value, out var value))
+                if (elem == null || !int.TryParse(elem.Value, out int value))
                     throw new FormatException($"'{name}' element is missing or invalid");
                 return value;
             }
@@ -112,7 +112,7 @@ namespace HackathonApp.Data.Services
             decimal GetDecimalElement(string name, decimal min, decimal max)
             {
                 XElement? elem = element.Element(name);
-                if (elem == null || !decimal.TryParse(elem.Value, out var value))
+                if (elem == null || !decimal.TryParse(elem.Value, out decimal value))
                     throw new FormatException($"'{name}' element is missing or invalid");
                 if (value < min || value > max)
                     throw new FormatException($"'{name}' must be between {min} and {max}");
@@ -122,7 +122,7 @@ namespace HackathonApp.Data.Services
             DateTime GetDateElement(string name)
             {
                 XElement? elem = element.Element(name);
-                if (elem == null || !DateTime.TryParse(elem.Value, out var value))
+                if (elem == null || !DateTime.TryParse(elem.Value, out DateTime value))
                     throw new FormatException($"'{name}' element is missing or has invalid date format");
                 return value;
             }

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "teamName": "ByteForge",
+    "projectName": "CareLink",
+    "category": "HealthTech",
+    "eventDate": "2023-11-18",
+    "score": 92.5,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 20,
+    "teamName": "ByteForge",
+    "projectName": "TeleMed\u002B",
+    "category": "HealthTech",
+    "eventDate": "2025-10-12",
+    "score": 91.0,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 10,
+    "teamName": "ByteForge",
+    "projectName": "ClinicQueue",
+    "category": "HealthTech",
+    "eventDate": "2024-11-10",
+    "score": 89.8,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  }
+]

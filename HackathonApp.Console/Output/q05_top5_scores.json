@@ -1,0 +1,52 @@
+[
+  {
+    "id": 19,
+    "teamName": "NeuralNova",
+    "projectName": "VisionAI",
+    "category": "AI-ML",
+    "eventDate": "2025-10-12",
+    "score": 96.1,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 5,
+    "teamName": "NeuralNova",
+    "projectName": "DocuAI",
+    "category": "AI-ML",
+    "eventDate": "2024-06-02",
+    "score": 95.0,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 11,
+    "teamName": "NeuralNova",
+    "projectName": "InsightAI",
+    "category": "AI-ML",
+    "eventDate": "2025-03-07",
+    "score": 93.6,
+    "members": 5,
+    "captain": "Reka Szabo"
+  },
+  {
+    "id": 1,
+    "teamName": "ByteForge",
+    "projectName": "CareLink",
+    "category": "HealthTech",
+    "eventDate": "2023-11-18",
+    "score": 92.5,
+    "members": 5,
+    "captain": "Anna Kovacs"
+  },
+  {
+    "id": 17,
+    "teamName": "GreenGrid",
+    "projectName": "SolarSync",
+    "category": "Energy",
+    "eventDate": "2025-09-05",
+    "score": 92.0,
+    "members": 4,
+    "captain": "Tamas Farkas"
+  }
+]

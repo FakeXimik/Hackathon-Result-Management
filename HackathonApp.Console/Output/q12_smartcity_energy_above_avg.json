@@ -1,0 +1,22 @@
+[
+  {
+    "id": 4,
+    "teamName": "CitySparks",
+    "projectName": "ParkWise",
+    "category": "SmartCity",
+    "eventDate": "2024-06-02",
+    "score": 90.2,
+    "members": 6,
+    "captain": "Peter Horvath"
+  },
+  {
+    "id": 17,
+    "teamName": "GreenGrid",
+    "projectName": "SolarSync",
+    "category": "Energy",
+    "eventDate": "2025-09-05",
+    "score": 92.0,
+    "members": 4,
+    "captain": "Tamas Farkas"
+  }
+]
